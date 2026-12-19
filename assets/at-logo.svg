@@ -1,9 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
-  <rect width="512" height="512" rx="120" fill="#0f172a"/>
-  <g fill="none" stroke-width="40" stroke-linejoin="bevel" transform="translate(0 10)">
-    <path d="M112 362 L190 140 L268 362" stroke="#ffffff"/>
-    <path d="M144 292 H236" stroke="#ffffff"/>
-    <path d="M300 150 H408" stroke="#3b82f6"/>
-    <path d="M354 150 V362" stroke="#ffffff"/>
+  <defs>
+    <filter id="g" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="c" gradientUnits="userSpaceOnUse" x1="140" y1="160" x2="400" y2="360">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="h" gradientUnits="userSpaceOnUse" x1="95" y1="70" x2="417" y2="442"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#22d3ee" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="512" height="512" rx="120" fill="#060912"/>
+  <rect width="512" height="512" rx="120" fill="url(#grid)"/>
+  <!-- HUD corners -->
+  <g stroke="#22d3ee" stroke-opacity="0.55" stroke-width="5" fill="none">
+    <path d="M96 128V96H128"/><path d="M384 96H416V128"/><path d="M416 384V416H384"/><path d="M128 416H96V384"/>
+  </g>
+  <!-- hexagon -->
+  <polygon points="256,70 417,163 417,349 256,442 95,349 95,163" fill="none" stroke="url(#h)" stroke-width="6" filter="url(#g)"/>
+  <!-- circuit traces -->
+  <g stroke="#22d3ee" stroke-width="4" fill="none" stroke-opacity="0.8">
+    <path d="M330 338V372H372L396 396"/>
+    <path d="M172 338V384"/>
+  </g>
+  <g fill="#22d3ee"><circle cx="396" cy="396" r="8"/><circle cx="172" cy="390" r="7"/></g>
+  <!-- AT monogram -->
+  <g fill="none" stroke="url(#c)" stroke-width="30" stroke-linejoin="miter" stroke-linecap="square" filter="url(#g)">
+    <path d="M150 338 L206 176 L262 338"/>
+    <path d="M184 282 H214"/>
+    <path d="M276 176 H384"/>
+    <path d="M330 206 V338"/>
   </g>
 </svg>
