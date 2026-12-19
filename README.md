@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/at-logo.svg" width="96" alt="AT logo" />
+</p>
+
 <!-- Header -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Amit%20Brijesh%20Tiwari&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20%7C%20Building%20clean%2C%20fast%20web%20experiences&descAlignY=58&descSize=16" />
